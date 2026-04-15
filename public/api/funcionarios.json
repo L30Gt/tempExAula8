@@ -1,0 +1,14 @@
+[
+	{
+		"cpf": "123123123-00",
+		"nome": "Leonardo",
+		"cargo": "Estagiario",
+		"salario": 3000
+	},
+	{
+		"cpf": "321321321-99",
+		"nome": "Laís",
+		"cargo": "Desenvolvedora Web",
+		"salario": 4000
+	}
+]
